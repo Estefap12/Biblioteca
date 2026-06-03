@@ -1,0 +1,229 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|c:\\users\\estef\\source\\repos\\bibliotecaapp\\bibliotecaapp\\data\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|solutionrelative:bibliotecaapp\\data\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|c:\\users\\estef\\source\\repos\\bibliotecaapp\\bibliotecaapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|solutionrelative:bibliotecaapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|c:\\users\\estef\\source\\repos\\bibliotecaapp\\bibliotecaapp\\data\\forms\\frmprestamos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|solutionrelative:bibliotecaapp\\data\\forms\\frmprestamos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|c:\\users\\estef\\source\\repos\\bibliotecaapp\\bibliotecaapp\\data\\forms\\frminforme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|solutionrelative:bibliotecaapp\\data\\forms\\frminforme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|c:\\users\\estef\\source\\repos\\bibliotecaapp\\bibliotecaapp\\data\\forms\\frmsuscriptores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|solutionrelative:bibliotecaapp\\data\\forms\\frmsuscriptores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|c:\\users\\estef\\source\\repos\\bibliotecaapp\\bibliotecaapp\\data\\forms\\frmlibros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|solutionrelative:bibliotecaapp\\data\\forms\\frmlibros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|c:\\users\\estef\\source\\repos\\bibliotecaapp\\bibliotecaapp\\data\\forms\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|solutionrelative:bibliotecaapp\\data\\forms\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|c:\\users\\estef\\source\\repos\\bibliotecaapp\\bibliotecaapp\\data\\forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|solutionrelative:bibliotecaapp\\data\\forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|c:\\users\\estef\\source\\repos\\bibliotecaapp\\bibliotecaapp\\data\\forms\\styles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|solutionrelative:bibliotecaapp\\data\\forms\\styles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|c:\\users\\estef\\source\\repos\\bibliotecaapp\\bibliotecaapp\\data\\models\\prestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|solutionrelative:bibliotecaapp\\data\\models\\prestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|c:\\users\\estef\\source\\repos\\bibliotecaapp\\bibliotecaapp\\data\\models\\suscriptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|solutionrelative:bibliotecaapp\\data\\models\\suscriptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|c:\\users\\estef\\source\\repos\\bibliotecaapp\\bibliotecaapp\\data\\models\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|solutionrelative:bibliotecaapp\\data\\models\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|c:\\users\\estef\\source\\repos\\bibliotecaapp\\bibliotecaapp\\data\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4ABDE5A-20EE-9A41-7499-30FE342D7C33}|BibliotecaApp\\BibliotecaApp.csproj|solutionrelative:bibliotecaapp\\data\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Program.cs",
+              "RelativeDocumentMoniker": "BibliotecaApp\\Program.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Program.cs",
+              "RelativeToolTip": "BibliotecaApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:36:43.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmPrestamos.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\Forms\\FrmPrestamos.cs",
+              "RelativeDocumentMoniker": "BibliotecaApp\\Data\\Forms\\FrmPrestamos.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\Forms\\FrmPrestamos.cs",
+              "RelativeToolTip": "BibliotecaApp\\Data\\Forms\\FrmPrestamos.cs",
+              "ViewState": "AgIAAPUAAAAAAAAAAAAkwBEBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:24:25.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "BibliotecaApp\\Data\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\DatabaseHelper.cs",
+              "RelativeToolTip": "BibliotecaApp\\Data\\DatabaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T21:29:13.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmInforme.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\Forms\\FrmInforme.cs",
+              "RelativeDocumentMoniker": "BibliotecaApp\\Data\\Forms\\FrmInforme.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\Forms\\FrmInforme.cs",
+              "RelativeToolTip": "BibliotecaApp\\Data\\Forms\\FrmInforme.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwG4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:35:55.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmSuscriptores.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\Forms\\FrmSuscriptores.cs",
+              "RelativeDocumentMoniker": "BibliotecaApp\\Data\\Forms\\FrmSuscriptores.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\Forms\\FrmSuscriptores.cs",
+              "RelativeToolTip": "BibliotecaApp\\Data\\Forms\\FrmSuscriptores.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAkwLUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:23:25.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmLibros.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\Forms\\FrmLibros.cs",
+              "RelativeDocumentMoniker": "BibliotecaApp\\Data\\Forms\\FrmLibros.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\Forms\\FrmLibros.cs",
+              "RelativeToolTip": "BibliotecaApp\\Data\\Forms\\FrmLibros.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAkwLMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:22:50.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmMenu.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\Forms\\FrmMenu.cs",
+              "RelativeDocumentMoniker": "BibliotecaApp\\Data\\Forms\\FrmMenu.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\Forms\\FrmMenu.cs",
+              "RelativeToolTip": "BibliotecaApp\\Data\\Forms\\FrmMenu.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwLQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:11:35.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmLogin.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\Forms\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "BibliotecaApp\\Data\\Forms\\FrmLogin.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\Forms\\FrmLogin.cs",
+              "RelativeToolTip": "BibliotecaApp\\Data\\Forms\\FrmLogin.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAkwKUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:05:40.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Styles.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\Forms\\Styles.cs",
+              "RelativeDocumentMoniker": "BibliotecaApp\\Data\\Forms\\Styles.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\Forms\\Styles.cs",
+              "RelativeToolTip": "BibliotecaApp\\Data\\Forms\\Styles.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAA5wFwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:04:08.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Prestamo.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\Models\\Prestamo.cs",
+              "RelativeDocumentMoniker": "BibliotecaApp\\Data\\Models\\Prestamo.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\Models\\Prestamo.cs",
+              "RelativeToolTip": "BibliotecaApp\\Data\\Models\\Prestamo.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAkwG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T21:56:53.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Suscriptor.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\Models\\Suscriptor.cs",
+              "RelativeDocumentMoniker": "BibliotecaApp\\Data\\Models\\Suscriptor.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\Models\\Suscriptor.cs",
+              "RelativeToolTip": "BibliotecaApp\\Data\\Models\\Suscriptor.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAkwFsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T21:47:58.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Libro.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\Models\\Libro.cs",
+              "RelativeDocumentMoniker": "BibliotecaApp\\Data\\Models\\Libro.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\Models\\Libro.cs",
+              "RelativeToolTip": "BibliotecaApp\\Data\\Models\\Libro.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAkwFYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T21:45:38.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "BibliotecaApp\\Data\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\BibliotecaApp\\BibliotecaApp\\Data\\Models\\Usuario.cs",
+              "RelativeToolTip": "BibliotecaApp\\Data\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T21:33:54.289Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
